@@ -1,0 +1,8 @@
+device_name,role,wired_or_wifi,room,default_gateway
+ISP ONT / Modem,Modem,Wired,Study,
+ISP ONT / Modem,Router,Wired,Study,192.168.1.1
+ISP ONT / Modem,Wi-Fi Access Point,Wired,Study,
+Partner Laptop,Work Computer,Wi-Fi,Study,
+Partner Phone,Mobile Phone,Wi-Fi,Study,
+Office Printer,Printer,Wi-Fi,Study,
+External Backup Drive,Backup Storage,Wired,Study,

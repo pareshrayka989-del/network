@@ -1,0 +1,7 @@
+Device: Partner Laptop
+Connection: Wi-Fi via Partner Phone hotspot
+Phone role: Modem and Router
+IPv4 Address: 172.20.10.2
+Subnet Mask: 255.255.255.240
+Default Gateway: 172.20.10.1
+DNS Server: 172.20.10.1
