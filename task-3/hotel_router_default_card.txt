@@ -1,0 +1,17 @@
+Hotel Sabarmati Residency - Front Desk
+Router Default-Setup Card
+Connection: Laptop on home Wi-Fi
+Command: ipconfig /all
+
+   DHCP Enabled. . . . . . . . . . . : Yes
+   IPv4 Address. . . . . . . . . . . : 192.168.1.42
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Monday, 1 June 2026 09:00:00
+   Lease Expires . . . . . . . . . . : Tuesday, 2 June 2026 09:00:00
+   Default Gateway . . . . . . . . . : 192.168.1.1
+   DHCP Server . . . . . . . . . . . : 192.168.1.1
+   DNS Servers . . . . . . . . . . . : 192.168.1.1
+
+Router sign-in page: http://192.168.1.1
+Screenshot: router_login_page.png
+Action taken: Page opened only. Not signed in. No setting changed.

@@ -1,0 +1,28 @@
+Hotel Sabarmati Residency
+Connection: Laptop on phone hotspot
+Command: ipconfig /all
+
+Wireless LAN adapter Wi-Fi:
+   DHCP Enabled. . . . . . . . . . . : Yes
+   IPv4 Address. . . . . . . . . . . : 172.20.10.2
+   Subnet Mask . . . . . . . . . . . : 255.255.255.240
+   Default Gateway . . . . . . . . . : 172.20.10.1
+   DHCP Server . . . . . . . . . . . : 172.20.10.1
+   DNS Servers . . . . . . . . . . . : 172.20.10.1
+
+Workings:
+Line 1: IP address = 172.20.10.2
+Line 2: Subnet mask = 255.255.255.240
+Line 3: 255 = 8 ones, 255 = 8 ones, 255 = 8 ones, 240 = 11110000 = 4 ones
+Line 4: Prefix length = 8 + 8 + 8 + 4 = /28
+Line 5: Host bits = 32 - 28 = 4
+Line 6: Block size in last octet = 256 - 240 = 16
+Line 7: Last octet 2 falls in block 0 to 15
+Line 8: Network address = 172.20.10.0
+Line 9: Broadcast address = 172.20.10.15
+Line 10: Total addresses = 2^4 = 16
+Line 11: Usable hosts = 16 - 2 = 14
+Line 12: First usable address = 172.20.10.1
+Line 13: Last usable address = 172.20.10.14
+Line 14: Gateway 172.20.10.1 is inside the usable range
+Line 15: Laptop 172.20.10.2 is inside the usable range
