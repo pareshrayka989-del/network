@@ -1,0 +1,7 @@
+check,result,what_i_saw
+Jacket damage,Pass,No cuts cracks or kinks along the blue jacket
+Plug clip intact,Pass,Both RJ45 clips spring back and are not broken
+Wires reaching plug end,Pass,All 8 wires visible at the front of both clear plugs
+Measured length against printed length,Pass,Printed 2m and measured about 2.0m end to end
+Pinout equal on both ends,Pass,T568B on End A and T568B on End B from pinout record
+Overall verdict,Pass,Spare Cat6 cable is fit to use

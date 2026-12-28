@@ -1,0 +1,4 @@
+cable_type,category_or_marking,shielded,connector,joins_what_to_what,tool_to_re-terminate
+Fibre optic lead,Single-mode G.657A2,No,SC/APC,Wall fibre socket to ONT optical port,Fusion splicer - ISP technician only
+Ethernet patch cable,Cat5e UTP,No,RJ45,ONT LAN1 to Router WAN,RJ45 crimping tool
+Ethernet patch cable,Cat6 UTP 2m,No,RJ45,Spare cable - not connected,RJ45 crimping tool
