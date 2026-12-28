@@ -1,0 +1,9 @@
+Patel Kirana Mart - Head Office Desk
+Captured after opening two websites
+Command: arp -a
+
+Interface: 192.168.1.42 --- 0x5
+  Internet Address      Physical Address      Type
+  192.168.1.1           aa-bb-cc-dd-ee-01     dynamic  <-- default gateway
+  192.168.1.43          aa-bb-cc-dd-ee-43     dynamic
+  192.168.1.50          aa-bb-cc-dd-ee-50     dynamic

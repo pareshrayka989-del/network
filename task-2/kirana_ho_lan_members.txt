@@ -1,0 +1,14 @@
+Patel Kirana Mart - Head Office Desk
+Network: Home Wi-Fi (same SSID for both devices)
+
+Device: Laptop
+IP Address: 192.168.1.42
+Subnet Mask: 255.255.255.0
+Prefix Length: /24
+Default Gateway: 192.168.1.1
+
+Device: Phone
+IP Address: 192.168.1.43
+Subnet Mask: 255.255.255.0
+Prefix Length: /24
+Default Gateway: 192.168.1.1

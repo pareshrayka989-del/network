@@ -1,0 +1,10 @@
+Patel Kirana Mart - Head Office Desk
+Default Gateway IP: 192.168.1.1
+
+Hardware address from kirana_ho_arp.txt: aa-bb-cc-dd-ee-01
+Address printed on router sticker:       AA-BB-CC-DD-EE-01
+
+Match: Yes, identical
+Maker prefix (first three pairs): AA-BB-CC = AA-BB-CC
+Wi-Fi password: hidden in router_label.jpg
+Serial number: hidden in router_label.jpg

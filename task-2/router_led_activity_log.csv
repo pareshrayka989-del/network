@@ -1,0 +1,18 @@
+led_or_port,idle_state,busy_state
+Power LED,Solid green,Solid green
+Internet LED,Solid green,Blinking green
+2.4G Wi-Fi LED,Solid green,Blinking green
+5G Wi-Fi LED,Solid green,Blinking green
+LAN1 LED,Off,Off
+LAN2 LED,Off,Off
+LAN3 LED,Solid green,Solid green
+LAN4 LED,Off,Off
+WPS LED,Off,Off
+WAN Port,Connected,Connected
+LAN1 Port,Empty,Empty
+LAN2 Port,Empty,Empty
+LAN3 Port,Connected,Connected
+LAN4 Port,Empty,Empty
+Power Port,Connected,Connected
+Reset Button,Not pressed,Not pressed
+WPS Button,Not pressed,Not pressed
