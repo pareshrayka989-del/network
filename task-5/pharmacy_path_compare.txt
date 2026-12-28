@@ -1,0 +1,27 @@
+Shreeji Pharmacy - Billing PC
+
+--- Home Wi-Fi ---
+ipconfig Default Gateway: 192.168.1.1
+
+> tracert -d example.com
+Tracing route to example.com [93.184.215.14]
+  1     2 ms     1 ms     2 ms  192.168.1.1
+  2    12 ms    11 ms    12 ms  10.20.0.1
+  3    18 ms    17 ms    18 ms  203.0.113.1
+  4     *        *        *     Request timed out.
+  5    28 ms    27 ms    28 ms  93.184.215.14
+Trace complete.
+First hop 192.168.1.1 = home default gateway: Yes
+
+--- Phone Hotspot ---
+ipconfig Default Gateway: 172.20.10.1
+
+> tracert -d example.com
+Tracing route to example.com [93.184.215.14]
+  1     3 ms     2 ms     3 ms  172.20.10.1
+  2    35 ms    34 ms    35 ms  10.64.0.1
+  3    48 ms    47 ms    48 ms  198.51.100.1
+  4     *        *        *     Request timed out.
+  5    63 ms    62 ms    63 ms  93.184.215.14
+Trace complete.
+First hop 172.20.10.1 = hotspot default gateway: Yes

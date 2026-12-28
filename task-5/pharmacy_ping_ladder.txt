@@ -1,0 +1,41 @@
+Shreeji Pharmacy - Billing PC
+Connection: Home Wi-Fi
+Own IP: 192.168.1.42
+Default Gateway: 192.168.1.1
+
+> ping -n 4 127.0.0.1
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)
+
+> ping -n 4 192.168.1.42
+Reply from 192.168.1.42: bytes=32 time<1ms TTL=128
+Reply from 192.168.1.42: bytes=32 time<1ms TTL=128
+Reply from 192.168.1.42: bytes=32 time<1ms TTL=128
+Reply from 192.168.1.42: bytes=32 time<1ms TTL=128
+Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)
+
+> ping -n 4 192.168.1.1
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+Reply from 192.168.1.1: bytes=32 time=1ms TTL=64
+Reply from 192.168.1.1: bytes=32 time=2ms TTL=64
+Reply from 192.168.1.1: bytes=32 time=1ms TTL=64
+Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)
+
+> ping -n 4 example.com
+Pinging example.com [93.184.215.14] with 32 bytes of data:
+Reply from 93.184.215.14: bytes=32 time=28ms TTL=56
+Reply from 93.184.215.14: bytes=32 time=27ms TTL=56
+Reply from 93.184.1 4: bytes=32 time=29ms TTL=56
+Reply from 93.184.215.14: bytes=32 time=28ms TTL=56
+Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)
+
+> ping -n 4 192.0.2.1
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+Packets: Sent = 4, Received = 0, Lost = 4 (100% loss)
+Result: Failed as expected - 192.0.2.1 is a documentation test address

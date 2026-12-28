@@ -1,0 +1,36 @@
+Shreeji Pharmacy - Billing PC
+Connection: Phone hotspot
+Own IP: 172.20.10.2
+Default Gateway: 172.20.10.1
+Home router: Not touched
+
+--- Fault: Phone mobile data OFF ---
+
+> ping -n 4 172.20.10.1
+Reply from 172.20.10.1: bytes=32 time=3ms TTL=64
+Reply from 172.20.10.1: bytes=32 time=2ms TTL=64
+Reply from 172.20.10.1: bytes=32 time=3ms TTL=64
+Reply from 172.20.10.1: bytes=32 time=2ms TTL=64
+Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)
+Result: Gateway succeeds - local hotspot link is working
+
+> ping -n 4 example.com
+Ping request could not find host example.com. Please check the name and try again.
+Result: Failed as expected - no internet beyond the phone
+
+> nslookup example.com
+Server:  UnKnown
+Address:  172.20.10.1
+*** UnKnown can't find example.com: No response from server
+Result: DNS fails because mobile data is off
+
+--- Recovery: Phone mobile data ON ---
+
+> ping -n 4 example.com
+Pinging example.com [93.184.215.14] with 32 bytes of data:
+Reply from 93.184.215.14: bytes=32 time=64ms TTL=52
+Reply from 93.184.215.14: bytes=32 time=61ms TTL=52
+Reply from 93.184.215.14: bytes=32 time=63ms TTL=52
+Reply from 93.184.215.14: bytes=32 time=62ms TTL=52
+Packets: Sent = 4, Received = 4, Lost = 0 (0% loss)
+Result: Succeeds after mobile data restored
